@@ -157,6 +157,15 @@ border-radius:var(--wobble-s);box-shadow:3px 3px 0 var(--ink);padding:.7rem .95r
 .correction-body{flex:1;min-width:0}
 .correction-body p{margin:.25rem 0 0}
 
+/* The picture of an article (MED-11) */
+.article-photo{margin:0 0 1.5rem;max-width:66ch}
+.photo-frame{border:2.5px solid var(--ink);border-radius:var(--wobble-s);background:var(--sec,var(--sky));padding:8px;box-shadow:4px 5px 0 var(--ink)}
+.photo-frame img{display:block;width:100%;height:auto;border:2px solid var(--ink);background:var(--card)}
+.photo-bar{display:flex;align-items:center;gap:.4rem;margin-bottom:-2px;padding:.3rem .6rem;border:2px solid var(--ink);background:var(--card);font-size:.85rem;overflow-wrap:anywhere}
+.photo-bar i{flex:none;width:.6rem;height:.6rem;border:1.5px solid var(--ink);border-radius:50%;background:var(--red)}
+.photo-bar i:nth-child(2){background:var(--yellow)}
+.photo-bar i:nth-child(3){background:var(--green);margin-right:.3rem}
+.article-photo figcaption{margin-top:.75rem;font-size:1rem}
 /* Article prose */
 .prose{max-width:66ch;overflow-wrap:break-word}
 .table-scroll{overflow-x:auto;margin:1.2rem 0}
